@@ -1,0 +1,665 @@
+TALAMIK — GRAMMAR & COMPLETE LEXICON
+Compiled edition: 19 December 2026
+
+This document describes Talamik grammar, pronunciation, the Loku-Tame writing system, and the full 500-entry lexicon. Etymological and language-origin notes are intentionally omitted.
+
+============================================================
+PART I — GRAMMAR DESCRIPTION
+============================================================
+
+1. SOUND SYSTEM AND PHONOLOGY
+
+Alphabet: 23 letters: a, b, d, e, f, g, h, i, k, l, m, n, o, p, r, s, t, u, v, w, y, j, z
+  Examples: Talamike
+  Note: Excludes c, q, x; uses y and j with specific values
+Vowel y: Pronounced slightly more open than [i] and usually longer [ɪː]; NEVER appears at the end of a word
+  Examples: kyma, tyla, myla
+  Note: Word-final y is strictly forbidden
+Consonant j: Pronounced like English 'y' [j] (palatal approximant)
+  Examples: jomi, zjomi, sjweli
+  Note: Can occur initially or after fricatives
+Consonant Frequency: Majority of consonant usage favors t, k, m, and l
+  Examples: Talamike, talu, mika, loke
+  Note: Core structural identity of the lexicon
+Consonant Clusters: Consonants cannot clash except Fricative (f, v, s, z — excluding h) + Approximant (l, r, w, j)
+  Examples: flote, vrali, sweli, zjomi
+  Note: All other consonant clusters are broken up or avoided
+Vowel Dissimilation: If two adjacent syllables have the exact same vowel, the second vowel mutates to 'e'
+  Examples: taka -> take, mulu -> mule, loko -> loke
+  Note: Applies across roots and derivations
+Word Stress: Penultimate (second-to-last syllable) stress
+  Examples: ta-LA-mi-ke, lo-KI-me
+  Note: Consistent rhythmic stress pattern
+Phonetic Distinctiveness: Words avoid English-like phonetics and sound patterns
+  Examples: lokime, makile, minume
+  Note: Maintains unique Talamik phonological identity
+
+Current clarifications and updates (December 2026):
+- The vowel Y is a short, more open I; it is a single vowel, not a sequence of two vowel sounds. Its design concept combines I and U.
+- The earlier grammar file describes Y as longer [ɪː]; this is superseded by the newer short-vowel description above.
+- The established vowel inventory is A, E, I, O, U, Y. The earlier grammar file does not provide full IPA values for every vowel.
+- Stress is normally penultimate (second-to-last syllable). Stress-shifted homographs may contrast with final stress; stress changes meaning and can distinguish grammatical category.
+- In speech, unstressed vowels retain their full, crisp vowel quality; they are not reduced. Stress is expressed with higher pitch and slightly stronger volume.
+- A superscript downward triangle, ▽, marks the stressed syllable in Loku-Tame when stress is explicitly written.
+
+2. SYLLABLES AND CONSONANT CLUSTERS
+
+- Consonant-vowel connections are written as CV: consonants connect to vowels through their top bars.
+- A consonant cluster is permitted when it consists of a fricative followed by an approximant. Fricatives: f, v, s, z (h is excluded). Approximants: l, r, w, j.
+- In a fricative–approximant cluster, the approximant is placed slightly to the right and above the fricative in Loku-Tame.
+- Other consonant clusters are avoided or broken up.
+- W and J have flowing glyph shapes to reflect their liquid/flowing sound quality.
+
+3. LOKU-TAME SCRIPT
+
+- Loku-Tame is Talamik’s script, with a 23-letter inventory corresponding to: a, b, d, e, f, g, h, i, k, l, m, n, o, p, r, s, t, u, v, w, y, j, z.
+- The script uses top bars to connect consonants to vowels in consonant-vowel sequences.
+- Dots on consonants are voicing marks: a dot indicates that the consonant is voiced.
+- L is represented with two strokes and one dot, reflecting its lateral articulation.
+- W and J use flowing forms to visually suggest their sound quality.
+- A superscript ▽ marks the stressed syllable when stress needs to be shown.
+- Stress is not necessarily marked in ordinary writing. Context, including sentence position, can distinguish stress-shifted homographs. The earlier lexicon/grammar description also mentions optional stress marking for poetry and tongue twisters; the current confirmed mark is superscript ▽.
+
+4. WORD STRESS AND STRESS-SHIFTED HOMOGRAPHS (HETERONYMS)
+
+- Default stress falls on the penultimate syllable.
+- Certain words can take final stress to create a different meaning and grammatical role. The spelling remains the same; the spoken stress pattern distinguishes the meanings.
+- Sentence position/SVO context can help readers or listeners identify the intended meaning.
+- Unstressed vowels remain full vowels; stress adds higher pitch and slightly stronger volume rather than vowel reduction.
+
+Confirmed stress-shifted pairs:
+tame: [ˈta.me] (noun: water, stream); [ta.ˈme] (verb: to write, inscribe).
+  Example: TAme taME kile. — The water inscribes a symbol.
+kame: [ˈka.me] (noun: seed, grain); [ka.ˈme] (verb: to read, decipher).
+  Example: Kyma kaME KAme. — The person reads the seed.
+mika: [ˈmi.ka] (noun: steam, vapor); [mi.ˈka] (verb: to sing, chant).
+  Example: MIka miKA sweli. — The steam sings quietly.
+tuka: [ˈtu.ka] (noun: house, dwelling); [tu.ˈka] (verb: to build, craft).
+  Example: Kyma tuKA TUka. — The person builds a house.
+flami: [ˈfla.mi] (adjective: bright, radiant); [fla.ˈmi] (verb: to shine, glow).
+  Example: FLAmi lume flaMI. — The bright eye glows.
+vrami: [ˈvra.mi] (noun: cave, cavern); [vra.ˈmi] (verb: to hide, conceal).
+  Example: VRAmi vraMI talu. — The cave conceals the hawk.
+swami: [ˈswa.mi] (noun: harmony, balance); [swa.ˈmi] (verb: to meet, gather).
+  Example: Mile swaMI lo SWAmi. — We gather in harmony.
+tyma: [ˈtʏ.ma] (noun: sun, daylight); [tʏ.ˈma] (verb: to run, sprint).
+  Example: TYma tyMA talu. — The sun races across the sky.
+kyma: [ˈkʏ.ma] (noun: person, traveler); [kʏ.ˈma] (verb: to jump, leap).
+  Example: KYma kyMA vrali. — The traveler leaps swiftly.
+loke: [ˈlo.ke] (noun: melody, song); [lo.ˈke] (verb: to echo, resonate).
+  Example: LOke loKE zjwali. — The melody echoes far away.
+flote: [ˈflo.te] (noun: stream, current); [flo.ˈte] (verb: to flow, drift).
+  Example: FLOte floTE sweli. — The current flows quietly.
+kila: [ˈki.la] (noun: ice, glacier); [ki.ˈla] (verb: to see, observe).
+  Example: Kyma kiLA KIla. — The person sees the glacier.
+
+5. BASIC WORD ORDER AND SYNTAX
+
+SV (Intransitive): Subject + Verb
+  Example: Talu mika.
+  Note: The hawk sings.
+SVO (Transitive): Subject + Verb + Object
+  Example: Talu mika loke.
+  Note: The hawk sings a song.
+SVA (Adverbial): Subject + Verb + Adverb
+  Example: Talu mika vrali.
+  Note: The hawk sings swiftly.
+SVOA (Transitive Adverbial): Subject + Verb + Object + Adverb
+  Example: Talu mika loke vrali.
+  Note: The hawk sings a song swiftly.
+Passive (V is done by S): Verb-te + ko + Subject
+  Example: Mikate ko talu.
+  Note: Singing is done by the hawk.
+Passive Adverbial (V is A done by S): Verb-te + Adverb + ko + Subject
+  Example: Mikate vrali ko talu.
+  Note: Singing is swiftly done by the hawk.
+
+6. MORPHOLOGY AND GRAMMATICAL PARTICLES
+
+Grammatical Gender: No grammatical gender on nouns, pronouns, adjectives, or verbs
+  Example: ka (he/she/it/they)
+  Note: Completely gender-neutral system
+Passive Formation: Suffix -te turns verb into passive action noun; particle 'ko' marks the agent ('by')
+  Example: mika -> mikate ko [S]
+  Note: Used in passive sentence structures
+Tense & Aspect: Uninflected verbs; pre-verbal particles mark tense/aspect (tako = past, unmarked = present, myla = future, kalo = progressive, tyma = perfect)
+  Example: Talu tako mika. / Talu myla mika.
+  Note: In passive, tense precedes V-te: Tako mikate ko talu.
+Negation: Particle 'kume' placed before the verb (or before the tense particle)
+  Example: Talu kume mika loke.
+  Note: The hawk does not sing a song.
+Yes/No Questions: Sentence-final question particle 'li' added without changing word order
+  Example: Talu mika loke li?
+  Note: Does the hawk sing a song?
+Wh-Questions: Interrogative words (kima, kime, kulo, kuta, kule, kumi, kuma) stay in-situ or front for focus
+  Example: Talu mika kime?
+  Note: What does the hawk sing?
+Modifiers (Adjectives & Adverbs): Adjectives follow the noun they modify; adverbs follow the verb/object (or V-te in passive)
+  Example: talu tako (big hawk); mika vrali (sings swiftly)
+  Note: Same lexical roots serve as adjectives and adverbs
+Possession: Possessive pronouns (mine, tune, kane) or preposition 'te' (of) follow the possessed noun
+  Example: loke mine / loke te talu
+  Note: my song / song of the hawk
+Ordinals: Suffix -te added to cardinal numbers (tami -> tamite, tame -> tamete)
+  Example: tamite (first), tamete (second)
+  Note: Reuses the nominalizing/participial suffix -te
+
+Additional grammatical inventory from the lexicon:
+- Tense/aspect/mood markers include past tako, future myla, progressive kalo, perfect tyma, habitual lyka, immediate-future mika, ability tali, obligation mote, permission keli, desire flami, suggestion sweli, imperative vrali, conditional zjali, uncertainty kame, and emphatic truth tyke.
+- Negation: kume. Yes/no question marker: li. Passive agent marker: ko. Passive suffix/nominalizer: -te.
+- Prepositions, conjunctions, question words, quantifiers, numbers, and ordinals are listed in the complete lexicon below.
+
+7. NOTES ON THE CURRENT DESCRIPTION
+
+- The supplied grammar CSV and lexicon are the source for the baseline rules and vocabulary. The December 2026 clarifications above incorporate the newer information supplied in the conversation.
+- Some forms have multiple meanings in the lexicon. These are retained as separate entries rather than silently merged.
+- The stress-shifted heteronym table records the explicitly supplied contrast pairs. Other repeated spellings in the lexicon are not automatically assumed to be stress-shifted heteronyms.
+
+============================================================
+PART II — COMPLETE 500-ENTRY LEXICON
+============================================================
+
+All 500 source entries are included below, preserving their original order, categories, spellings, and meanings. Source notes are intentionally excluded.
+
+001. [Grammar / Pronouns & Demonstratives] mi — I, me
+002. [Grammar / Pronouns & Demonstratives] tu — you (singular)
+003. [Grammar / Pronouns & Demonstratives] ka — they, he, she, it (gender-neutral)
+004. [Grammar / Pronouns & Demonstratives] mile — we, us
+005. [Grammar / Pronouns & Demonstratives] tule — you (plural)
+006. [Grammar / Pronouns & Demonstratives] kale — they, them
+007. [Grammar / Pronouns & Demonstratives] mine — my, mine
+008. [Grammar / Pronouns & Demonstratives] tune — your, yours
+009. [Grammar / Pronouns & Demonstratives] kane — their, its
+010. [Grammar / Pronouns & Demonstratives] tame — this
+011. [Grammar / Pronouns & Demonstratives] kome — that
+012. [Grammar / Pronouns & Demonstratives] tameli — these
+013. [Grammar / Pronouns & Demonstratives] komeli — those
+014. [Grammar / Pronouns & Demonstratives] kima — who
+015. [Grammar / Pronouns & Demonstratives] kime — what
+016. [Grammar / Pronouns & Demonstratives] tika — someone, anyone
+017. [Grammar / Pronouns & Demonstratives] tike — something, anything
+018. [Grammar / Pronouns & Demonstratives] kume — nothing, no one, none
+019. [Grammar / Tense, Aspect, Mood & Voice] tako — past tense marker
+020. [Grammar / Tense, Aspect, Mood & Voice] myla — future tense marker
+021. [Grammar / Tense, Aspect, Mood & Voice] kalo — ongoing / progressive aspect (-ing)
+022. [Grammar / Tense, Aspect, Mood & Voice] tyma — completed / perfect aspect (have done)
+023. [Grammar / Tense, Aspect, Mood & Voice] lyka — habitual aspect (usually)
+024. [Grammar / Tense, Aspect, Mood & Voice] mika — immediate future (about to)
+025. [Grammar / Tense, Aspect, Mood & Voice] -te — passive verb nominalizer (being done)
+026. [Grammar / Tense, Aspect, Mood & Voice] ko — passive agent marker (by)
+027. [Grammar / Tense, Aspect, Mood & Voice] kume — negation (not, never)
+028. [Grammar / Tense, Aspect, Mood & Voice] tali — potential / ability (can, able to)
+029. [Grammar / Tense, Aspect, Mood & Voice] mote — obligation (must, have to)
+030. [Grammar / Tense, Aspect, Mood & Voice] keli — permission (may, allowed to)
+031. [Grammar / Tense, Aspect, Mood & Voice] flami — desire / volition (want to)
+032. [Grammar / Tense, Aspect, Mood & Voice] sweli — suggestion (should, ought to)
+033. [Grammar / Tense, Aspect, Mood & Voice] vrali — imperative marker (do!, let's!)
+034. [Grammar / Tense, Aspect, Mood & Voice] zjali — conditional / hypothetical (would)
+035. [Grammar / Tense, Aspect, Mood & Voice] kame — uncertainty (might, maybe)
+036. [Grammar / Tense, Aspect, Mood & Voice] tyke — emphatic truth (indeed, truly)
+037. [Grammar / Prepositions & Spatial Relators] lo — in, inside
+038. [Grammar / Prepositions & Spatial Relators] ta — on, upon
+039. [Grammar / Prepositions & Spatial Relators] ku — at, by
+040. [Grammar / Prepositions & Spatial Relators] ma — to, toward
+041. [Grammar / Prepositions & Spatial Relators] li — from, out of
+042. [Grammar / Prepositions & Spatial Relators] te — of, belonging to
+043. [Grammar / Prepositions & Spatial Relators] ke — with, using (instrument)
+044. [Grammar / Prepositions & Spatial Relators] me — without
+045. [Grammar / Prepositions & Spatial Relators] le — for, on behalf of
+046. [Grammar / Prepositions & Spatial Relators] talu — above, over
+047. [Grammar / Prepositions & Spatial Relators] kalu — below, under
+048. [Grammar / Prepositions & Spatial Relators] malu — behind, after
+049. [Grammar / Prepositions & Spatial Relators] lamu — in front of, before
+050. [Grammar / Prepositions & Spatial Relators] tami — beside, next to
+051. [Grammar / Prepositions & Spatial Relators] kami — between, among
+052. [Grammar / Prepositions & Spatial Relators] mali — around, surrounding
+053. [Grammar / Prepositions & Spatial Relators] lami — through, across
+054. [Grammar / Prepositions & Spatial Relators] flote — into
+055. [Grammar / Prepositions & Spatial Relators] vrate — out from
+056. [Grammar / Prepositions & Spatial Relators] swale — near, close to
+057. [Grammar / Prepositions & Spatial Relators] zjale — far from
+058. [Grammar / Prepositions & Spatial Relators] kyle — against, opposite
+059. [Grammar / Conjunctions & Clause Connectors] la — and
+060. [Grammar / Conjunctions & Clause Connectors] to — or
+061. [Grammar / Conjunctions & Clause Connectors] mu — but, however
+062. [Grammar / Conjunctions & Clause Connectors] ka — so, therefore
+063. [Grammar / Conjunctions & Clause Connectors] kame — if, whether
+064. [Grammar / Conjunctions & Clause Connectors] tako — when, while
+065. [Grammar / Conjunctions & Clause Connectors] tyle — because, since
+066. [Grammar / Conjunctions & Clause Connectors] myle — although, even though
+067. [Grammar / Conjunctions & Clause Connectors] kila — that (complementizer)
+068. [Grammar / Conjunctions & Clause Connectors] loka — in order to, so that
+069. [Grammar / Conjunctions & Clause Connectors] tami — also, too
+070. [Grammar / Conjunctions & Clause Connectors] kume — neither, nor
+071. [Grammar / Conjunctions & Clause Connectors] flume — besides, moreover
+072. [Grammar / Conjunctions & Clause Connectors] sjwali — whereas, on the other hand
+073. [Grammar / Conjunctions & Clause Connectors] vrami — until
+074. [Grammar / Conjunctions & Clause Connectors] zjwami — unless
+075. [Grammar / Questions, Quantifiers & Degree Words] li — yes/no question marker
+076. [Grammar / Questions, Quantifiers & Degree Words] kima — who?
+077. [Grammar / Questions, Quantifiers & Degree Words] kime — what?
+078. [Grammar / Questions, Quantifiers & Degree Words] kulo — where?
+079. [Grammar / Questions, Quantifiers & Degree Words] kuta — when?
+080. [Grammar / Questions, Quantifiers & Degree Words] kule — why?
+081. [Grammar / Questions, Quantifiers & Degree Words] kumi — how?
+082. [Grammar / Questions, Quantifiers & Degree Words] kuma — how many / how much?
+083. [Grammar / Questions, Quantifiers & Degree Words] tola — all, every
+084. [Grammar / Questions, Quantifiers & Degree Words] mola — many, much
+085. [Grammar / Questions, Quantifiers & Degree Words] lyma — some, a few
+086. [Grammar / Questions, Quantifiers & Degree Words] tymi — little, few
+087. [Grammar / Questions, Quantifiers & Degree Words] kamo — each, every single
+088. [Grammar / Questions, Quantifiers & Degree Words] tamo — other, another
+089. [Grammar / Questions, Quantifiers & Degree Words] flami — more (comparative)
+090. [Grammar / Questions, Quantifiers & Degree Words] vrami — most (superlative)
+091. [Grammar / Numbers & Ordinals] kume — zero (0)
+092. [Grammar / Numbers & Ordinals] tami — one (1)
+093. [Grammar / Numbers & Ordinals] tame — two (2)
+094. [Grammar / Numbers & Ordinals] talu — three (3)
+095. [Grammar / Numbers & Ordinals] kalu — four (4)
+096. [Grammar / Numbers & Ordinals] malu — five (5)
+097. [Grammar / Numbers & Ordinals] lamu — six (6)
+098. [Grammar / Numbers & Ordinals] tyla — seven (7)
+099. [Grammar / Numbers & Ordinals] kyla — eight (8)
+100. [Grammar / Numbers & Ordinals] myla — nine (9)
+101. [Vocabulary / Nature, Elements & Weather] tame — water, river
+102. [Vocabulary / Nature, Elements & Weather] tyla — fire, flame
+103. [Vocabulary / Nature, Elements & Weather] kome — stone, rock
+104. [Vocabulary / Nature, Elements & Weather] malu — night, darkness
+105. [Vocabulary / Nature, Elements & Weather] sjweli — wind, breeze
+106. [Vocabulary / Nature, Elements & Weather] lumine — light, spark
+107. [Vocabulary / Nature, Elements & Weather] talu — sky, atmosphere
+108. [Vocabulary / Nature, Elements & Weather] kalu — earth, soil
+109. [Vocabulary / Nature, Elements & Weather] myla — star, constellation
+110. [Vocabulary / Nature, Elements & Weather] tyma — sun, daylight
+111. [Vocabulary / Nature, Elements & Weather] luma — moon
+112. [Vocabulary / Nature, Elements & Weather] flume — cloud, mist
+113. [Vocabulary / Nature, Elements & Weather] vrate — rain, storm
+114. [Vocabulary / Nature, Elements & Weather] swale — snow, frost
+115. [Vocabulary / Nature, Elements & Weather] zjwali — thunder, rumble
+116. [Vocabulary / Nature, Elements & Weather] kyle — lightning, flash
+117. [Vocabulary / Nature, Elements & Weather] tola — mountain, peak
+118. [Vocabulary / Nature, Elements & Weather] mola — valley, canyon
+119. [Vocabulary / Nature, Elements & Weather] lyma — ocean, sea
+120. [Vocabulary / Nature, Elements & Weather] tymi — lake, pond
+121. [Vocabulary / Nature, Elements & Weather] kamo — island
+122. [Vocabulary / Nature, Elements & Weather] tamo — desert, sand
+123. [Vocabulary / Nature, Elements & Weather] flami — forest, woods
+124. [Vocabulary / Nature, Elements & Weather] vrami — cave, cavern
+125. [Vocabulary / Nature, Elements & Weather] sjwami — meadow, field
+126. [Vocabulary / Nature, Elements & Weather] zjwami — mud, clay
+127. [Vocabulary / Nature, Elements & Weather] kila — ice, glacier
+128. [Vocabulary / Nature, Elements & Weather] tika — smoke, ash
+129. [Vocabulary / Nature, Elements & Weather] mika — steam, vapor
+130. [Vocabulary / Nature, Elements & Weather] lika — wave, tide
+131. [Vocabulary / Nature, Elements & Weather] tuko — metal, iron
+132. [Vocabulary / Nature, Elements & Weather] kuto — gold, mineral
+133. [Vocabulary / Nature, Elements & Weather] muto — crystal, glass
+134. [Vocabulary / Nature, Elements & Weather] luto — dust, powder
+135. [Vocabulary / Nature, Elements & Weather] flako — lightning bolt
+136. [Vocabulary / Nature, Elements & Weather] vrako — earthquake, tremor
+137. [Vocabulary / Nature, Elements & Weather] swako — shadow, shade
+138. [Vocabulary / Nature, Elements & Weather] zjako — horizon
+139. [Vocabulary / Nature, Elements & Weather] kyma — weather, climate
+140. [Vocabulary / Nature, Elements & Weather] tyka — heat, warmth
+141. [Vocabulary / Nature, Elements & Weather] myka — cold, chill
+142. [Vocabulary / Nature, Elements & Weather] lyka — season
+143. [Vocabulary / Nature, Elements & Weather] tameko — spring (season)
+144. [Vocabulary / Nature, Elements & Weather] kameko — summer
+145. [Vocabulary / Nature, Elements & Weather] mameko — autumn
+146. [Vocabulary / Nature, Elements & Weather] lameko — winter
+147. [Vocabulary / Nature, Elements & Weather] flote — stream, current
+148. [Vocabulary / Nature, Elements & Weather] vrote — cliff, ridge
+149. [Vocabulary / Nature, Elements & Weather] swote — shore, coast
+150. [Vocabulary / Nature, Elements & Weather] zjote — swamp, marsh
+151. [Vocabulary / Animals & Plants] talu — hawk, bird
+152. [Vocabulary / Animals & Plants] kalu — wolf, wild dog
+153. [Vocabulary / Animals & Plants] malu — bear
+154. [Vocabulary / Animals & Plants] lamu — deer, stag
+155. [Vocabulary / Animals & Plants] tyla — fox
+156. [Vocabulary / Animals & Plants] kyla — owl
+157. [Vocabulary / Animals & Plants] myla — snake, serpent
+158. [Vocabulary / Animals & Plants] lyla — fish
+159. [Vocabulary / Animals & Plants] flime — butterfly, moth
+160. [Vocabulary / Animals & Plants] vrime — spider
+161. [Vocabulary / Animals & Plants] swime — bee, wasp
+162. [Vocabulary / Animals & Plants] zjime — ant, beetle
+163. [Vocabulary / Animals & Plants] tako — horse, steed
+164. [Vocabulary / Animals & Plants] kako — cat, feline
+165. [Vocabulary / Animals & Plants] mako — whale, sea beast
+166. [Vocabulary / Animals & Plants] lako — turtle, tortoise
+167. [Vocabulary / Animals & Plants] tyko — frog, toad
+168. [Vocabulary / Animals & Plants] kyko — rabbit, hare
+169. [Vocabulary / Animals & Plants] myko — crow, raven
+170. [Vocabulary / Animals & Plants] lyko — bat
+171. [Vocabulary / Animals & Plants] flamu — tree, oak
+172. [Vocabulary / Animals & Plants] vramu — flower, blossom
+173. [Vocabulary / Animals & Plants] swamu — grass, herb
+174. [Vocabulary / Animals & Plants] zjamu — root, bulb
+175. [Vocabulary / Animals & Plants] tame — leaf, foliage
+176. [Vocabulary / Animals & Plants] kame — seed, grain
+177. [Vocabulary / Animals & Plants] mame — fruit, berry
+178. [Vocabulary / Animals & Plants] lame — branch, limb
+179. [Vocabulary / Animals & Plants] tyme — bark, shell
+180. [Vocabulary / Animals & Plants] kyme — moss, fern
+181. [Vocabulary / Animals & Plants] myme — thorn, spine
+182. [Vocabulary / Animals & Plants] lyme — mushroom, fungus
+183. [Vocabulary / Animals & Plants] flote — vine, creeper
+184. [Vocabulary / Animals & Plants] vrote — reed, bamboo
+185. [Vocabulary / Animals & Plants] swote — pine, cedar
+186. [Vocabulary / Animals & Plants] zjote — seaweed, kelp
+187. [Vocabulary / Animals & Plants] tula — feather, plume
+188. [Vocabulary / Animals & Plants] kula — wing, pinion
+189. [Vocabulary / Animals & Plants] mula — claw, talon
+190. [Vocabulary / Animals & Plants] lula — tail
+191. [Vocabulary / Animals & Plants] tyla — horn, antler
+192. [Vocabulary / Animals & Plants] kyla — scale, shell
+193. [Vocabulary / Animals & Plants] myla — nest, den
+194. [Vocabulary / Animals & Plants] lyla — herd, flock
+195. [Vocabulary / Animals & Plants] flika — predator, hunter
+196. [Vocabulary / People, Body & Health] kyma — person, human
+197. [Vocabulary / People, Body & Health] tyma — adult, elder
+198. [Vocabulary / People, Body & Health] myma — child, youth
+199. [Vocabulary / People, Body & Health] lyma — family, kin
+200. [Vocabulary / People, Body & Health] tako — friend, companion
+201. [Vocabulary / People, Body & Health] kako — enemy, rival
+202. [Vocabulary / People, Body & Health] mako — leader, chief
+203. [Vocabulary / People, Body & Health] lako — teacher, mentor
+204. [Vocabulary / People, Body & Health] tyko — student, apprentice
+205. [Vocabulary / People, Body & Health] kyko — traveler, nomad
+206. [Vocabulary / People, Body & Health] myko — healer, doctor
+207. [Vocabulary / People, Body & Health] lyko — artist, maker
+208. [Vocabulary / People, Body & Health] flami — head, skull
+209. [Vocabulary / People, Body & Health] vrami — face, visage
+210. [Vocabulary / People, Body & Health] swami — eye, sight
+211. [Vocabulary / People, Body & Health] zjami — ear, hearing
+212. [Vocabulary / People, Body & Health] tame — nose, scent
+213. [Vocabulary / People, Body & Health] kame — mouth, lips
+214. [Vocabulary / People, Body & Health] mame — tooth, jaw
+215. [Vocabulary / People, Body & Health] lame — tongue, voice
+216. [Vocabulary / People, Body & Health] tyme — neck, throat
+217. [Vocabulary / People, Body & Health] kyme — shoulder
+218. [Vocabulary / People, Body & Health] myme — arm, limb
+219. [Vocabulary / People, Body & Health] lyme — hand, palm
+220. [Vocabulary / People, Body & Health] flote — finger, digit
+221. [Vocabulary / People, Body & Health] vrote — chest, torso
+222. [Vocabulary / People, Body & Health] swote — heart, pulse
+223. [Vocabulary / People, Body & Health] zjote — lung, breath
+224. [Vocabulary / People, Body & Health] tula — stomach, belly
+225. [Vocabulary / People, Body & Health] kula — back, spine
+226. [Vocabulary / People, Body & Health] mula — leg, thigh
+227. [Vocabulary / People, Body & Health] lula — foot, step
+228. [Vocabulary / People, Body & Health] tyla — bone, skeleton
+229. [Vocabulary / People, Body & Health] kyla — blood, vein
+230. [Vocabulary / People, Body & Health] myla — skin, hide
+231. [Vocabulary / People, Body & Health] lyla — hair, fur
+232. [Vocabulary / People, Body & Health] flika — muscle, strength
+233. [Vocabulary / People, Body & Health] vrika — brain, mind
+234. [Vocabulary / People, Body & Health] swika — tear, weeping
+235. [Vocabulary / People, Body & Health] zjika — sweat, fever
+236. [Vocabulary / People, Body & Health] tako — health, vigor
+237. [Vocabulary / People, Body & Health] kako — wound, scar
+238. [Vocabulary / People, Body & Health] mako — sickness, plague
+239. [Vocabulary / People, Body & Health] lako — medicine, remedy
+240. [Vocabulary / People, Body & Health] tyko — sleep, slumber
+241. [Vocabulary / People, Body & Health] kyko — dream, vision
+242. [Vocabulary / People, Body & Health] myko — pain, ache
+243. [Vocabulary / People, Body & Health] lyko — hunger, appetite
+244. [Vocabulary / People, Body & Health] flamu — thirst
+245. [Vocabulary / People, Body & Health] vramu — fatigue, exhaustion
+246. [Vocabulary / Food, Home, Tools & Objects] makile — meal, feast
+247. [Vocabulary / Food, Home, Tools & Objects] minume — drink, beverage
+248. [Vocabulary / Food, Home, Tools & Objects] tame — bread, loaf
+249. [Vocabulary / Food, Home, Tools & Objects] kame — meat, flesh
+250. [Vocabulary / Food, Home, Tools & Objects] mame — soup, broth
+251. [Vocabulary / Food, Home, Tools & Objects] lame — salt, spice
+252. [Vocabulary / Food, Home, Tools & Objects] tyme — honey, sugar
+253. [Vocabulary / Food, Home, Tools & Objects] kyme — oil, fat
+254. [Vocabulary / Food, Home, Tools & Objects] myme — milk, cream
+255. [Vocabulary / Food, Home, Tools & Objects] lyme — tea, brew
+256. [Vocabulary / Food, Home, Tools & Objects] tuka — house, dwelling
+257. [Vocabulary / Food, Home, Tools & Objects] kuke — room, chamber
+258. [Vocabulary / Food, Home, Tools & Objects] muka — door, gate
+259. [Vocabulary / Food, Home, Tools & Objects] luka — window, opening
+260. [Vocabulary / Food, Home, Tools & Objects] tyka — roof, ceiling
+261. [Vocabulary / Food, Home, Tools & Objects] kyka — floor, ground
+262. [Vocabulary / Food, Home, Tools & Objects] myka — wall, barrier
+263. [Vocabulary / Food, Home, Tools & Objects] lyka — bed, mat
+264. [Vocabulary / Food, Home, Tools & Objects] flote — table, desk
+265. [Vocabulary / Food, Home, Tools & Objects] vrote — chair, seat
+266. [Vocabulary / Food, Home, Tools & Objects] swote — lamp, lantern
+267. [Vocabulary / Food, Home, Tools & Objects] zjote — mirror, reflection
+268. [Vocabulary / Food, Home, Tools & Objects] tola — knife, blade
+269. [Vocabulary / Food, Home, Tools & Objects] kola — hammer, mallet
+270. [Vocabulary / Food, Home, Tools & Objects] mola — rope, cord
+271. [Vocabulary / Food, Home, Tools & Objects] lola — needle, pin
+272. [Vocabulary / Food, Home, Tools & Objects] tyla — wheel, axle
+273. [Vocabulary / Food, Home, Tools & Objects] kyla — boat, vessel
+274. [Vocabulary / Food, Home, Tools & Objects] myla — bridge, arch
+275. [Vocabulary / Food, Home, Tools & Objects] lyla — road, path
+276. [Vocabulary / Food, Home, Tools & Objects] flami — book, scroll
+277. [Vocabulary / Food, Home, Tools & Objects] vrami — paper, page
+278. [Vocabulary / Food, Home, Tools & Objects] swami — pen, brush
+279. [Vocabulary / Food, Home, Tools & Objects] zjami — ink, dye
+280. [Vocabulary / Food, Home, Tools & Objects] tako — bag, sack
+281. [Vocabulary / Food, Home, Tools & Objects] kako — box, chest
+282. [Vocabulary / Food, Home, Tools & Objects] mako — cup, bowl
+283. [Vocabulary / Food, Home, Tools & Objects] lako — plate, dish
+284. [Vocabulary / Food, Home, Tools & Objects] tyko — pot, cauldron
+285. [Vocabulary / Food, Home, Tools & Objects] kyko — key, lock
+286. [Vocabulary / Food, Home, Tools & Objects] myko — clock, sundial
+287. [Vocabulary / Food, Home, Tools & Objects] lyko — bell, chime
+288. [Vocabulary / Food, Home, Tools & Objects] flamu — drum, percussion
+289. [Vocabulary / Food, Home, Tools & Objects] vramu — flute, pipe
+290. [Vocabulary / Food, Home, Tools & Objects] swamu — string, harp
+291. [Vocabulary / Food, Home, Tools & Objects] zjamu — clothing, tunic
+292. [Vocabulary / Food, Home, Tools & Objects] tula — shoe, boot
+293. [Vocabulary / Food, Home, Tools & Objects] kula — hat, hood
+294. [Vocabulary / Food, Home, Tools & Objects] mula — belt, strap
+295. [Vocabulary / Food, Home, Tools & Objects] lula — ring, band
+296. [Vocabulary / Food, Home, Tools & Objects] flika — shield, armor
+297. [Vocabulary / Food, Home, Tools & Objects] vrika — spear, lance
+298. [Vocabulary / Food, Home, Tools & Objects] swika — bow, arc
+299. [Vocabulary / Food, Home, Tools & Objects] zjika — arrow, dart
+300. [Vocabulary / Food, Home, Tools & Objects] tyme — coin, currency
+301. [Vocabulary / Core Verbs — Actions & Motion] mika — to sing, chant
+302. [Vocabulary / Core Verbs — Actions & Motion] makile — to eat, feast
+303. [Vocabulary / Core Verbs — Actions & Motion] minume — to drink, sip
+304. [Vocabulary / Core Verbs — Actions & Motion] tikame — to listen, notice
+305. [Vocabulary / Core Verbs — Actions & Motion] kila — to see, observe
+306. [Vocabulary / Core Verbs — Actions & Motion] mote — to walk, travel
+307. [Vocabulary / Core Verbs — Actions & Motion] tuka — to build, craft
+308. [Vocabulary / Core Verbs — Actions & Motion] flime — to fly, glide
+309. [Vocabulary / Core Verbs — Actions & Motion] lami — to speak, converse
+310. [Vocabulary / Core Verbs — Actions & Motion] toma — to take, grab
+311. [Vocabulary / Core Verbs — Actions & Motion] koma — to give, offer
+312. [Vocabulary / Core Verbs — Actions & Motion] mome — to hold, carry
+313. [Vocabulary / Core Verbs — Actions & Motion] loma — to drop, release
+314. [Vocabulary / Core Verbs — Actions & Motion] tyma — to run, sprint
+315. [Vocabulary / Core Verbs — Actions & Motion] kyma — to jump, leap
+316. [Vocabulary / Core Verbs — Actions & Motion] myma — to swim, dive
+317. [Vocabulary / Core Verbs — Actions & Motion] lyma — to climb, ascend
+318. [Vocabulary / Core Verbs — Actions & Motion] flote — to flow, drift
+319. [Vocabulary / Core Verbs — Actions & Motion] vrote — to fall, tumble
+320. [Vocabulary / Core Verbs — Actions & Motion] swote — to push, shove
+321. [Vocabulary / Core Verbs — Actions & Motion] zjote — to pull, drag
+322. [Vocabulary / Core Verbs — Actions & Motion] tako — to open, unlock
+323. [Vocabulary / Core Verbs — Actions & Motion] kako — to close, seal
+324. [Vocabulary / Core Verbs — Actions & Motion] mako — to break, shatter
+325. [Vocabulary / Core Verbs — Actions & Motion] lako — to fix, repair
+326. [Vocabulary / Core Verbs — Actions & Motion] tyko — to cut, slice
+327. [Vocabulary / Core Verbs — Actions & Motion] kyko — to tie, bind
+328. [Vocabulary / Core Verbs — Actions & Motion] myko — to wash, cleanse
+329. [Vocabulary / Core Verbs — Actions & Motion] lyko — to burn, ignite
+330. [Vocabulary / Core Verbs — Actions & Motion] flami — to shine, glow
+331. [Vocabulary / Core Verbs — Actions & Motion] vrami — to hide, conceal
+332. [Vocabulary / Core Verbs — Actions & Motion] swami — to meet, gather
+333. [Vocabulary / Core Verbs — Actions & Motion] zjami — to separate, divide
+334. [Vocabulary / Core Verbs — Actions & Motion] tula — to sleep, rest
+335. [Vocabulary / Core Verbs — Actions & Motion] kula — to wake, rise
+336. [Vocabulary / Core Verbs — Actions & Motion] mula — to sit, settle
+337. [Vocabulary / Core Verbs — Actions & Motion] lula — to stand, remain
+338. [Vocabulary / Core Verbs — Actions & Motion] tyla — to turn, spin
+339. [Vocabulary / Core Verbs — Actions & Motion] kyla — to throw, cast
+340. [Vocabulary / Core Verbs — Actions & Motion] myla — to catch, trap
+341. [Vocabulary / Core Verbs — Actions & Motion] lyla — to dig, excavate
+342. [Vocabulary / Core Verbs — Actions & Motion] flika — to plant, sow
+343. [Vocabulary / Core Verbs — Actions & Motion] vrika — to harvest, reap
+344. [Vocabulary / Core Verbs — Actions & Motion] swika — to cook, bake
+345. [Vocabulary / Core Verbs — Actions & Motion] zjika — to weave, braid
+346. [Vocabulary / Core Verbs — Actions & Motion] tame — to write, inscribe
+347. [Vocabulary / Core Verbs — Actions & Motion] kame — to read, decipher
+348. [Vocabulary / Core Verbs — Actions & Motion] mame — to count, measure
+349. [Vocabulary / Core Verbs — Actions & Motion] lame — to draw, paint
+350. [Vocabulary / Core Verbs — Actions & Motion] tyme — to play, perform
+351. [Vocabulary / Core Verbs — Actions & Motion] kyme — to dance, sway
+352. [Vocabulary / Core Verbs — Actions & Motion] myme — to laugh, smile
+353. [Vocabulary / Core Verbs — Actions & Motion] lyme — to cry, mourn
+354. [Vocabulary / Core Verbs — Actions & Motion] flamu — to shout, call
+355. [Vocabulary / Core Verbs — Actions & Motion] vramu — to whisper, murmur
+356. [Vocabulary / Core Verbs — Actions & Motion] swamu — to breathe, sigh
+357. [Vocabulary / Core Verbs — Actions & Motion] zjamu — to touch, feel
+358. [Vocabulary / Core Verbs — Actions & Motion] tola — to buy, trade
+359. [Vocabulary / Core Verbs — Actions & Motion] kola — to sell, barter
+360. [Vocabulary / Core Verbs — Actions & Motion] mola — to lead, guide
+361. [Vocabulary / Core Verbs — Actions & Motion] lola — to follow, pursue
+362. [Vocabulary / Core Verbs — Actions & Motion] mute — to change, transform
+363. [Vocabulary / Core Verbs — Actions & Motion] kute — to begin, start
+364. [Vocabulary / Core Verbs — Actions & Motion] lute — to finish, end
+365. [Vocabulary / Core Verbs — Actions & Motion] tyte — to wait, pause
+366. [Vocabulary / Cognition, Emotion & Abstract Nouns] lokime — story, rumor
+367. [Vocabulary / Cognition, Emotion & Abstract Nouns] loke — song, melody
+368. [Vocabulary / Cognition, Emotion & Abstract Nouns] loku — language, speech
+369. [Vocabulary / Cognition, Emotion & Abstract Nouns] kile — letter, symbol, thought
+370. [Vocabulary / Cognition, Emotion & Abstract Nouns] zjomi — gender, category
+371. [Vocabulary / Cognition, Emotion & Abstract Nouns] tyka — knowledge, wisdom
+372. [Vocabulary / Cognition, Emotion & Abstract Nouns] kyka — memory, recall
+373. [Vocabulary / Cognition, Emotion & Abstract Nouns] myka — idea, concept
+374. [Vocabulary / Cognition, Emotion & Abstract Nouns] lyka — truth, fact
+375. [Vocabulary / Cognition, Emotion & Abstract Nouns] flote — lie, illusion
+376. [Vocabulary / Cognition, Emotion & Abstract Nouns] vrote — doubt, mystery
+377. [Vocabulary / Cognition, Emotion & Abstract Nouns] swote — hope, faith
+378. [Vocabulary / Cognition, Emotion & Abstract Nouns] zjote — fear, dread
+379. [Vocabulary / Cognition, Emotion & Abstract Nouns] tako — joy, delight
+380. [Vocabulary / Cognition, Emotion & Abstract Nouns] kako — sorrow, grief
+381. [Vocabulary / Cognition, Emotion & Abstract Nouns] mako — anger, fury
+382. [Vocabulary / Cognition, Emotion & Abstract Nouns] lako — peace, calm
+383. [Vocabulary / Cognition, Emotion & Abstract Nouns] tyko — love, affection
+384. [Vocabulary / Cognition, Emotion & Abstract Nouns] kyko — trust, loyalty
+385. [Vocabulary / Cognition, Emotion & Abstract Nouns] myko — pride, honor
+386. [Vocabulary / Cognition, Emotion & Abstract Nouns] lyko — shame, regret
+387. [Vocabulary / Cognition, Emotion & Abstract Nouns] flami — courage, bravery
+388. [Vocabulary / Cognition, Emotion & Abstract Nouns] vrami — patience, endurance
+389. [Vocabulary / Cognition, Emotion & Abstract Nouns] swami — harmony, balance
+390. [Vocabulary / Cognition, Emotion & Abstract Nouns] zjami — chaos, disorder
+391. [Vocabulary / Cognition, Emotion & Abstract Nouns] tula — time, era
+392. [Vocabulary / Cognition, Emotion & Abstract Nouns] kula — past, history
+393. [Vocabulary / Cognition, Emotion & Abstract Nouns] mula — future, destiny
+394. [Vocabulary / Cognition, Emotion & Abstract Nouns] lula — moment, instant
+395. [Vocabulary / Cognition, Emotion & Abstract Nouns] tyla — name, title
+396. [Vocabulary / Cognition, Emotion & Abstract Nouns] kyla — law, rule
+397. [Vocabulary / Cognition, Emotion & Abstract Nouns] myla — freedom, liberty
+398. [Vocabulary / Cognition, Emotion & Abstract Nouns] lyla — power, authority
+399. [Vocabulary / Cognition, Emotion & Abstract Nouns] flika — luck, chance
+400. [Vocabulary / Cognition, Emotion & Abstract Nouns] vrika — skill, craft
+401. [Vocabulary / Cognition, Emotion & Abstract Nouns] swika — goal, purpose
+402. [Vocabulary / Cognition, Emotion & Abstract Nouns] zjika — problem, riddle
+403. [Vocabulary / Cognition, Emotion & Abstract Nouns] tame — answer, solution
+404. [Vocabulary / Cognition, Emotion & Abstract Nouns] kame — choice, option
+405. [Vocabulary / Cognition, Emotion & Abstract Nouns] mame — dream, ambition
+406. [Vocabulary / Cognition, Emotion & Abstract Nouns] lame — spirit, soul
+407. [Vocabulary / Cognition, Emotion & Abstract Nouns] tyme — life, existence
+408. [Vocabulary / Cognition, Emotion & Abstract Nouns] kyme — death, ending
+409. [Vocabulary / Cognition, Emotion & Abstract Nouns] myme — beauty, grace
+410. [Vocabulary / Cognition, Emotion & Abstract Nouns] lyme — justice, fairness
+411. [Vocabulary / Adjectives & Adverbs] vrali — swift, swiftly
+412. [Vocabulary / Adjectives & Adverbs] sweli — quiet, quietly
+413. [Vocabulary / Adjectives & Adverbs] keli — clear, clearly
+414. [Vocabulary / Adjectives & Adverbs] fleti — clean, cleanly
+415. [Vocabulary / Adjectives & Adverbs] tami — neutral, second, again
+416. [Vocabulary / Adjectives & Adverbs] katu — hard, harsh
+417. [Vocabulary / Adjectives & Adverbs] matu — soft, gentle
+418. [Vocabulary / Adjectives & Adverbs] latu — smooth, sleek
+419. [Vocabulary / Adjectives & Adverbs] tyte — rough, coarse
+420. [Vocabulary / Adjectives & Adverbs] kytu — sharp, keen
+421. [Vocabulary / Adjectives & Adverbs] mytu — dull, blunt
+422. [Vocabulary / Adjectives & Adverbs] lytu — heavy, weighty
+423. [Vocabulary / Adjectives & Adverbs] flatu — light (weight), airy
+424. [Vocabulary / Adjectives & Adverbs] vratu — fast, rapid
+425. [Vocabulary / Adjectives & Adverbs] swatu — slow, gradual
+426. [Vocabulary / Adjectives & Adverbs] zjatu — sudden, abrupt
+427. [Vocabulary / Adjectives & Adverbs] tako — big, large
+428. [Vocabulary / Adjectives & Adverbs] kako — small, tiny
+429. [Vocabulary / Adjectives & Adverbs] mako — tall, high
+430. [Vocabulary / Adjectives & Adverbs] lako — short, low
+431. [Vocabulary / Adjectives & Adverbs] tyko — long, extended
+432. [Vocabulary / Adjectives & Adverbs] kyko — wide, broad
+433. [Vocabulary / Adjectives & Adverbs] myko — narrow, tight
+434. [Vocabulary / Adjectives & Adverbs] lyko — deep, profound
+435. [Vocabulary / Adjectives & Adverbs] flami — bright, radiant
+436. [Vocabulary / Adjectives & Adverbs] vrami — dark, dim
+437. [Vocabulary / Adjectives & Adverbs] swami — warm, cozy
+438. [Vocabulary / Adjectives & Adverbs] zjami — cold, freezing
+439. [Vocabulary / Adjectives & Adverbs] tula — hot, scorching
+440. [Vocabulary / Adjectives & Adverbs] kula — wet, damp
+441. [Vocabulary / Adjectives & Adverbs] mula — dry, arid
+442. [Vocabulary / Adjectives & Adverbs] lula — full, complete
+443. [Vocabulary / Adjectives & Adverbs] tyla — empty, hollow
+444. [Vocabulary / Adjectives & Adverbs] kyla — new, fresh
+445. [Vocabulary / Adjectives & Adverbs] myla — old, ancient
+446. [Vocabulary / Adjectives & Adverbs] lyla — young, youthful
+447. [Vocabulary / Adjectives & Adverbs] flika — strong, sturdy
+448. [Vocabulary / Adjectives & Adverbs] vrika — weak, fragile
+449. [Vocabulary / Adjectives & Adverbs] swika — loud, resonant
+450. [Vocabulary / Adjectives & Adverbs] zjika — silent, mute
+451. [Vocabulary / Adjectives & Adverbs] tame — sweet, pleasant
+452. [Vocabulary / Adjectives & Adverbs] kame — sour, tart
+453. [Vocabulary / Adjectives & Adverbs] mame — bitter, acrid
+454. [Vocabulary / Adjectives & Adverbs] lame — salty, savory
+455. [Vocabulary / Adjectives & Adverbs] tyme — good, virtuous
+456. [Vocabulary / Adjectives & Adverbs] kyme — bad, harmful
+457. [Vocabulary / Adjectives & Adverbs] myme — true, accurate
+458. [Vocabulary / Adjectives & Adverbs] lyme — false, mistaken
+459. [Vocabulary / Adjectives & Adverbs] flamu — easy, simple
+460. [Vocabulary / Adjectives & Adverbs] vramu — difficult, complex
+461. [Vocabulary / Adjectives & Adverbs] swamu — safe, secure
+462. [Vocabulary / Adjectives & Adverbs] zjamu — dangerous, risky
+463. [Vocabulary / Adjectives & Adverbs] tola — rich, abundant
+464. [Vocabulary / Adjectives & Adverbs] kola — poor, scarce
+465. [Vocabulary / Adjectives & Adverbs] mola — happy, joyful
+466. [Vocabulary / Adjectives & Adverbs] lola — sad, gloomy
+467. [Vocabulary / Adjectives & Adverbs] tyla — angry, fierce
+468. [Vocabulary / Adjectives & Adverbs] kyla — calm, serene
+469. [Vocabulary / Adjectives & Adverbs] myla — brave, bold
+470. [Vocabulary / Adjectives & Adverbs] lyla — timid, shy
+471. [Vocabulary / Adjectives & Adverbs] flote — clever, wise
+472. [Vocabulary / Adjectives & Adverbs] vrote — foolish, unwise
+473. [Vocabulary / Adjectives & Adverbs] swote — kind, generous
+474. [Vocabulary / Adjectives & Adverbs] zjote — cruel, harsh
+475. [Vocabulary / Adjectives & Adverbs] tako — white, pale
+476. [Vocabulary / Adjectives & Adverbs] kako — black, dark
+477. [Vocabulary / Adjectives & Adverbs] mako — red, crimson
+478. [Vocabulary / Adjectives & Adverbs] lako — blue, azure
+479. [Vocabulary / Adjectives & Adverbs] tyko — green, verdant
+480. [Vocabulary / Adjectives & Adverbs] kyko — yellow, golden
+481. [Vocabulary / Adjectives & Adverbs] myko — purple, violet
+482. [Vocabulary / Adjectives & Adverbs] lyko — brown, earthy
+483. [Vocabulary / Adjectives & Adverbs] flami — gray, silver
+484. [Vocabulary / Adjectives & Adverbs] vrami — pink, rose
+485. [Vocabulary / Adjectives & Adverbs] swami — orange, amber
+486. [Vocabulary / Adjectives & Adverbs] zjami — colorful, vivid
+487. [Vocabulary / Adjectives & Adverbs] tula — near, nearby
+488. [Vocabulary / Adjectives & Adverbs] kula — far, distantly
+489. [Vocabulary / Adjectives & Adverbs] mula — always, forever
+490. [Vocabulary / Adjectives & Adverbs] lula — sometimes, occasionally
+491. [Vocabulary / Adjectives & Adverbs] tyla — often, frequently
+492. [Vocabulary / Adjectives & Adverbs] kyla — rarely, seldom
+493. [Vocabulary / Adjectives & Adverbs] myla — together, jointly
+494. [Vocabulary / Adjectives & Adverbs] lyla — alone, solo
+495. [Vocabulary / Adjectives & Adverbs] flika — early, soon
+496. [Vocabulary / Adjectives & Adverbs] vrika — late, tardy
+497. [Vocabulary / Adjectives & Adverbs] swika — inside, inward
+498. [Vocabulary / Adjectives & Adverbs] zjika — outside, outward
+499. [Vocabulary / Adjectives & Adverbs] tyme — upward, above
+500. [Vocabulary / Adjectives & Adverbs] kyme — downward, below
+
+END OF TALAMIK GRAMMAR & LEXICON

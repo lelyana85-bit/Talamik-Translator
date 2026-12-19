@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Talamik</string>
+    <string name="nav_translate">Translate</string>
+    <string name="nav_lexicon">Lexicon</string>
+    <string name="nav_sounds">IPA</string>
+    <string name="nav_guide">Guide</string>
+    <string name="mode_en_to_tl">EN → TL</string>
+    <string name="mode_tl_to_en">TL → EN</string>
+    <string name="mode_tl_to_ipa">TL → IPA</string>
+    <string name="download_guide">Download Guide (.txt)</string>
+    <string name="save_to_downloads">Save to Downloads</string>
+    <string name="choose_location">Save As…</string>
+    <string name="share_guide">Share .txt</string>
+    <string name="guide_filename">Talamik_Grammar_and_Complete_Lexicon.txt</string>
+    <string name="in_development_badge">In dev</string>
+    <string name="in_development_label">App in Development</string>
+    <string name="in_development_note">Translation rules, IPA articulation notes, and Loku-Tame script support are actively being refined.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Talamik",
+  "description": "English–Talamik translator, Talamik-to-IPA phonetic transcriber with stress-shifted heteronyms, complete 500-entry lexicon browser, and downloadable grammar guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
